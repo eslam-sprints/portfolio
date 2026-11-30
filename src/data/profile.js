@@ -91,9 +91,10 @@ export const projects = [
   {
     title: 'يلا نفكّر (Yalla Nfakkar) — Kids’ Thinking Games',
     description:
-      'Kids solve a mystery by playing thinking games: every win earns a clue, and six clues reveal the secret. The puzzles are generated on the fly and always fair, adapt to each child’s level, and come with Egyptian Arabic voices for 8 characters.',
+      'Kids solve a mystery in each world by playing thinking games (counting, memory, mazes, balance, sudoku) that get harder as they win. 8 hero friends read every line aloud in Egyptian Arabic. Free, with no ads.',
     tags: ['Flutter', 'Dart', 'Game design', 'TTS'],
-    linkLabel: 'In development',
+    url: 'https://yalla-nfakkar.web.app',
+    linkLabel: 'Website',
   },
   {
     title: 'ITIDA Gigs — Freelancing Program Platform',
