@@ -89,6 +89,14 @@ export const experience = [
 
 export const projects = [
   {
+    title: 'Dynamic Island for Linux (KDE & GNOME)',
+    description:
+      'iPhone-style Dynamic Island for the Linux desktop: a morphing pill that shows music with synced lyrics, notifications, downloads, meetings, prayer times and health reminders. Open source, with an Arabic interface.',
+    tags: ['QML', 'JavaScript', 'KDE Plasma', 'GNOME'],
+    url: 'https://kde-dynamic-island.vercel.app',
+    linkLabel: 'Website',
+  },
+  {
     title: 'يلا نفكّر (Yalla Nfakkar) — Kids’ Thinking Games',
     description:
       'Kids solve a mystery in each world by playing thinking games (counting, memory, mazes, balance, sudoku) that get harder as they win. 8 hero friends read every line aloud in Egyptian Arabic. Free, with no ads.',
